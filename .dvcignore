@@ -1,0 +1,18 @@
+# Environnements Python
+.venv/
+.venv_dl/
+**/__pycache__/
+
+# Archives téléchargées
+*.part
+*.tgz
+*.zip
+*.tar
+*.gz
+
+# MLflow
+mlflow.db*
+mlruns/
+mlartifacts/
+# Windows temporary files
+Thumbs.db
